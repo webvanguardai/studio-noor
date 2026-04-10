@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Studio Noor | Luxury Interior Design Dubai",
     description:
       "Award-winning luxury interior design studio in Dubai. Specializing in high-end villas, penthouses, and premium apartments.",
-    url: "https://studio-noor.vercel.app",
+    url: "https://studio-noor-zeta.vercel.app",
     siteName: "Studio Noor",
     locale: "en_AE",
     type: "website",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     ],
   },
   alternates: {
-    canonical: "https://studio-noor.vercel.app",
+    canonical: "https://studio-noor-zeta.vercel.app",
   },
   icons: {
     icon: "/favicon.svg",
@@ -48,7 +48,7 @@ const jsonLd = {
   name: "Studio Noor",
   description:
     "Award-winning luxury interior design studio in Dubai specializing in high-end villas and premium apartments.",
-  url: "https://studio-noor.vercel.app",
+  url: "https://studio-noor-zeta.vercel.app",
   telephone: "+971585324519",
   address: {
     "@type": "PostalAddress",
